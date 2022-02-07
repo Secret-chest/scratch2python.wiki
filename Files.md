@@ -14,3 +14,4 @@
 | `requirements.txt`| List of requirements (install from this file)                                                    |
 | `README.md`       | README                                                                                           |
 | `LICENSE`         | GPL-3.0 license                                                                                  |
+| `config.py`        | Config                                                                                        |
