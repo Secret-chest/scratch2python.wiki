@@ -1,1 +1,1 @@
-Copyright (C) 2021 Secret-chest and other contributors
+Copyright (C) 2022 Secret-chest and other contributors
